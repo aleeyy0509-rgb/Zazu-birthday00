@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Duaa 💖</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      height: 100vh;
+      overflow: hidden;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: linear-gradient(135deg, #ffafcc, #cdb4db, #ffc8dd);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    .scene {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Main Card */
+    .card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(14px);
+      border-radius: 25px;
+      padding: 30px 35px;
+      width: min(90%, 420px);
+      text-align: center;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+      animation: float 4s ease-in-out infinite;
+      z-index: 5;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+      50% { transform: translate(-50%, -50%) translateY(-12px); }
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      background: linear-gradient(90deg, #ff006e, #ffbe0b, #fb5607);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px rgba(255,0,110,0.4); }
+      to { text-shadow: 0 0 25px rgba(255,190,11,0.9); }
+    }
+
+    .message {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-top: 10px;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+      animation-delay: 1.2s;
+    }
+
+    @keyframes fadeIn { to { opacity: 1; } }
+
+    /* Calendar */
+    .calendar {
+      margin: 20px auto 0;
+      background: rgba(255,255,255,0.25);
+      border-radius: 18px;
+      padding: 15px;
+      width: 100%;
+      color: #fff;
+      animation: fadeIn 2s ease forwards;
+      animation-delay: 2.2s;
+      opacity: 0;
+    }
+
+    .calendar h2 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      font-size: 0.85rem;
+    }
+
+    .day {
+      padding: 6px 0;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.15);
+    }
+
+    .special {
+      border: 2px solid red;
+      box-shadow: 0 0 12px red;
+      animation: pulse 1.6s infinite;
+      background: rgba(255,0,0,0.3);
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 5px red; }
+      50% { box-shadow: 0 0 18px red; }
+      100% { box-shadow: 0 0 5px red; }
+    }
+
+    /* Balloons */
+    .balloon {
+      position: absolute;
+      bottom: -120px;
+      width: 40px;
+      height: 55px;
+      border-radius: 50% 50% 50% 50%;
+      animation: rise linear infinite;
+      opacity: 0.9;
+    }
+
+    @keyframes rise {
+      to { transform: translateY(-120vh); }
+    }
+
+    /* Confetti */
+    .confetti {
+      position: absolute;
+      top: -10px;
+      width: 8px;
+      height: 8px;
+      animation: fall linear infinite;
+      opacity: 0.9;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(110vh) rotate(720deg); }
+    }
+
+    /* Hearts */
+    .heart {
+      position: absolute;
+      font-size: 16px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+      to { transform: translateY(-120vh); opacity: 0; }
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="scene">
+
+  <div class="card">
+    <h1>Happy Birthday Duaa 💖</h1>
+
+    <div class="message">
+      Your birthday is not just a special day for you,
+      it is also one of the most special days of my life.
+      You are my princess, my happiness, and the reason
+      my world feels so full of love.
+      I’m grateful for every moment with you,
+      today and always. 💕
+    </div>
+
+    <div class="calendar">
+      <h2>February 2026</h2>
+      <div class="grid">
+        <div class="day">1</div><div class="day">2</div><div class="day">3</div><div class="day">4</div><div class="day">5</div><div class="day">6</div><div class="day">7</div>
+        <div class="day special">8</div><div class="day">9</div><div class="day">10</div><div class="day">11</div><div class="day">12</div><div class="day">13</div><div class="day">14</div>
+        <div class="day">15</div><div class="day">16</div><div class="day">17</div><div class="day">18</div><div class="day">19</div><div class="day">20</div><div class="day">21</div>
+        <div class="day">22</div><div class="day">23</div><div class="day">24</div><div class="day">25</div><div class="day">26</div><div class="day">27</div><div class="day">28</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  const balloonColors = ['#ffafcc', '#ffc8dd', '#cdb4db', '#ffbe0b', '#fb5607'];
+  const confettiColors = ['#ff006e', '#8338ec', '#3a86ff', '#ffbe0b'];
+
+  for (let i = 0; i < 14; i++) {
+    const b = document.createElement('div');
+    b.className = 'balloon';
+    b.style.left = Math.random() * 100 + 'vw';
+    b.style.background = balloonColors[Math.floor(Math.random() * balloonColors.length)];
+    b.style.animationDuration = 8 + Math.random() * 6 + 's';
+    document.body.appendChild(b);
+  }
+
+  for (let i = 0; i < 120; i++) {
+    const c = document.createElement('div');
+    c.className = 'confetti';
+    c.style.left = Math.random() * 100 + 'vw';
+    c.style.background = confettiColors[Math.floor(Math.random() * confettiColors.length)];
+    c.style.animationDuration = 3 + Math.random() * 4 + 's';
+    document.body.appendChild(c);
+  }
+
+  for (let i = 0; i < 25; i++) {
+    const h = document.createElement('div');
+    h.className = 'heart';
+    h.innerHTML = '❤';
+    h.style.left = Math.random() * 100 + 'vw';
+    h.style.bottom = '-20px';
+    h.style.animationDuration = 4 + Math.random() * 4 + 's';
+    document.body.appendChild(h);
+  }
+</script>
+
+</body>
+</html>
